@@ -65,14 +65,7 @@ function Brand({ name }: { name?: string }) {
         <i aria-hidden="true" />QUAIN
       </span>
       {name && (
-        <a
-          className="byline"
-          href="#contact"
-          onClick={(e) => {
-            e.preventDefault()
-            document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-          }}
-        >
+        <a className="byline" href={LINKEDIN_URL} target="_blank" rel="noopener">
           {name}
         </a>
       )}
